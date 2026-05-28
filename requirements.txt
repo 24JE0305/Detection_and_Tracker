@@ -1,0 +1,5 @@
+ultralytics
+filterpy
+scipy
+opencv-python
+numpy
